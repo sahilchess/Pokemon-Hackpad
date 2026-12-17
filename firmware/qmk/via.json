@@ -1,0 +1,45 @@
+{
+  "name": "Pokemon Hackpad",
+  "vendorId": "0xCB00",
+  "productId": "0x0001",
+  "keycodes": [],
+  "menus": [],
+  "customKeycodes": [
+    {
+      "name": "SCRN_PASTE",
+      "title": "Screenshot & Paste",
+      "shortName": "SCRN"
+    },
+    {
+      "name": "OLED_MODE",
+      "title": "Cycle OLED Mode",
+      "shortName": "OLED"
+    },
+    {
+      "name": "ENC_CYCLE",
+      "title": "Cycle Layer (hold 3s = bootloader)",
+      "shortName": "LAYER"
+    }
+  ],
+  "matrix": {
+    "rows": 2,
+    "cols": 3
+  },
+  "layouts": {
+    "keymap": [
+      [
+        "0,0",
+        "0,1",
+        {
+          "x": 0.25
+        },
+        "0,2\n\n\n\n\n\n\n\n\ne0"
+      ],
+      [
+        "1,0",
+        "1,1",
+        "1,2"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,5 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "kicadcarepackage") (type "KiCad") (uri "${KIPRJMOD}/lib/kicad_care_package/footprints.pretty") (options "") (descr ""))
+	(lib (name "OLED") (type "KiCad") (uri "${KIPRJMOD}/lib/OLED/footprints.pretty") (options "") (descr ""))
+)

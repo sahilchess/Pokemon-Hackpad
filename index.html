@@ -13,13 +13,13 @@
 
         <div class="model-wrap">
             <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
-            <model-viewer src="assets/model.glb" camera-controls auto-rotate poster="assets/photo.png" shadow-intensity="1" environment-image="neutral" style="width:100%;height:500px"></model-viewer>
+            <model-viewer src="assets/model.glb" camera-controls auto-rotate poster="assets/hackpad_build.jpeg" shadow-intensity="1" environment-image="neutral" style="width:100%;height:500px"></model-viewer>
             <p class="hint">drag to rotate, scroll to zoom</p>
         </div>
 
         <div class="desc reveal">
             <h2>what is this thing</h2>
-            <p>a 5 key macropad with a rotary encoder and 3 SK6812 MINI E RGB LEDs, running KMK firmware on a XIAO RP2040. built through <a href="https://hackpad.hackclub.com" target="_blank">hackpad</a>, a Hack Club program where you design your own macropad and get it for free. case modeled in onshape, pcb in kicad.</p>
+            <p>a 5 key macropad with a rotary encoder and a 128x32 oled, running custom QMK + VIA firmware on a XIAO RP2040. built through <a href="https://hackpad.hackclub.com" target="_blank">hackpad</a>, a Hack Club program where you design your own macropad and get it for free. case modeled in onshape, pcb in kicad.</p>
             <div class="icons">
                 <img src="assets/icons/kicad_icon.png" alt="kicad">
                 <img src="assets/icons/onshape_icon.png" alt="onshape">
@@ -29,10 +29,11 @@
         <div class="desc reveal">
             <h2>features</h2>
             <ul>
-                <li>an EC11 rotary encoder, controls volume, click to mute</li>
-                <li>3 SK6812 MINI E RGB LEDs, swirl and static modes</li>
-                <li>5 Cherry MX style keys</li>
-                <li>pokemon themed design</li>
+                <li>5 Cherry MX style keys and an EC11 rotary encoder</li>
+                <li>128x32 oled that shows the live keymap for the current layer</li>
+                <li>idle pokemon animation, 204 frames</li>
+                <li>5 layers, all remappable in VIA</li>
+                <li>pokemon themed 3d printed case</li>
             </ul>
         </div>
 
@@ -46,30 +47,32 @@
 
         <div class="desc reveal">
             <h2>pcb</h2>
-            <p>made in kicad. <a href="https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2Fsahilchess%2FPokemon-Hackpad%2Ftree%2Fmain%2FPCB" target="_blank">view the pcb on kicanvas</a></p>
+            <p>made in kicad. <a href="https://kicanvas.org/?repo=https%3A%2F%2Fgithub.com%2Fsahilchess%2FPokemon-Hackpad%2Ftree%2Fmain%2Fhardware%2Fpcb" target="_blank">view the pcb on kicanvas</a></p>
             <img src="https://github.com/user-attachments/assets/e868651f-b0b2-4760-a1d3-5f7368389428" alt="pcb render 1">
             <img src="https://github.com/user-attachments/assets/b562254a-c9d8-4f44-96f8-50fde488c712" alt="pcb render 2">
         </div>
 
         <div class="desc reveal">
             <h2>firmware overview</h2>
-            <p>uses <a href="https://github.com/KMKfw/kmk_firmware" target="_blank">KMK</a> firmware for everything.</p>
+            <p>runs custom <a href="https://qmk.fm" target="_blank">QMK</a> firmware with <a href="https://usevia.app" target="_blank">VIA</a> support. <a href="https://github.com/sahilchess/Pokemon-Hackpad/tree/main/firmware" target="_blank">source here</a></p>
             <ul>
-                <li>the rotary encoder changes volume, press to mute</li>
-                <li>the 5 regular keys are copy, paste, undo, redo</li>
-                <li>rgb leds swirl by default, static color available</li>
+                <li>click the encoder to cycle layers, hold it 3s to enter the bootloader</li>
+                <li>encoder + key 1 cycles 3 oled modes: keybinds only, keybinds + animation, keybinds &rarr; status &rarr; animation</li>
+                <li>layers for productivity, media, and browser/desktop nav, plus 2 blank layers for VIA</li>
+                <li>the oled reads the keymap live, so changes in VIA show up instantly</li>
             </ul>
         </div>
 
         <div class="desc reveal">
             <h2>bom</h2>
-            <p>everything you need to make this. <a href="http://github.com/sahilchess/Pokemon-Hackpad/blob/main/production/BOM.md" target="_blank">more elaborate bom here</a></p>
+            <p>everything you need to make this. <a href="https://github.com/sahilchess/Pokemon-Hackpad/blob/main/docs/BOM.md" target="_blank">more elaborate bom here</a></p>
             <ul>
                 <li>5x cherry mx switches</li>
                 <li>5x dsa keycaps</li>
                 <li>6x 1N4148 do-35 diodes</li>
                 <li>3x sk6812 mini e rgb leds</li>
                 <li>1x ec11 rotary encoder</li>
+                <li>1x 0.91in 128x32 ssd1306 oled</li>
                 <li>1x xiao rp2040</li>
             </ul>
         </div>
